@@ -193,3 +193,99 @@
 講義補充（不在 Lab.txt，共 22 條，可在選單關閉）：肩胛背神經、長胸神經、鎖骨下肌神經、肩胛上神經、外胸神經、內胸神經、高肩胛下神經、胸背神經、低肩胛下神經、上臂內側皮神經、前臂內側皮神經、後骨間神經、髂腹下神經、髂鼠蹊神經、大腿外側皮神經、隱神經、梨狀肌神經、股方肌神經、大腿後皮神經、會陰神經、內側足底神經、外側足底神經。詳見 [NERVE_DATA.md](NERVE_DATA.md)。
 
 題庫：301 題（輪抽、不重複）；自動化檢查 574 個題目站，無錯誤。
+
+
+## 第二批：心臟、血管與內分泌（`cardio.html`、`endocrine.html`）
+
+依更新後的 `Lab.txt`：內分泌 11 行（切面 7＋實體 4）；心臟與血管 66 行。✅＝3D 模型＋文字；📝＝僅文字（Z-Anatomy 無獨立網格，3D 顯示所在位置）。
+
+題庫大小：心臟與血管 67 項（3D 64）；內分泌 11 項（3D 10，含 3 項補充）
+
+### 內分泌系統
+
+| 課程表原文 | 狀態 | 備註 |
+|---|---|---|
+| 切面：Pituitary gland（腦下腺） | ✅ |  |
+| 切面：Pineal gland（松果腺） | ✅ |  |
+| 切面：Thymus（胸腺） | ✅ |  |
+| 切面：Thyroid gland（甲狀腺） | ✅ |  |
+| 切面：Adrenal gland（腎上腺） | ✅ |  |
+| 切面：Pancreas（胰臟） | ✅ |  |
+| 切面：Ovary（卵巢）／ Testis（睪丸） | 📝 ✅ | Z-Anatomy 無女性生殖系統模型，本項目僅提供文字資料。 |
+| 實體：Thyroid gland（甲狀腺） | ✅ |  |
+| 實體：Adrenal gland（腎上腺） | ✅ |  |
+| 實體：Pancreas（胰臟） | ✅ |  |
+| 實體：Ovary（卵巢）／ Testis（睪丸） | 📝 ✅ | Z-Anatomy 無女性生殖系統模型，本項目僅提供文字資料。 |
+
+### 心臟、冠狀循環、主動脈分支與靜脈
+
+| 課程表原文 | 狀態 | 備註 |
+|---|---|---|
+| Right atrium（右心房） | ✅ |  |
+| Right auricle（右心耳） | ✅ | 心房網格依位置切出的近似區域 |
+| Pectinate m.（梳狀肌） | 📝 | 無獨立 3D 網格；顯示右心房（切面） |
+| Fossa ovalis（卵圓窩） | 📝 | 無獨立 3D 網格；顯示右心房（切面） |
+| Left atrium（左心房） | ✅ |  |
+| Left auricle（左心耳） | ✅ | 近似區域 |
+| Right ventricle（右心室） | ✅ |  |
+| Tricuspid valve（三尖瓣） | ✅ | 右房室瓣的隔側瓣與下瓣（模型無前瓣） |
+| Chordae tendineae（腱索） | ✅ | 由瓣葉網格依高度切分（近似） |
+| Papillary m.（乳頭狀肌） | ✅ |  |
+| Trabeculae carneae（心肉柱） | 📝 | 無獨立 3D 網格；顯示右／左心室（切面） |
+| Pulmonary valve（肺動脈瓣） | ✅ |  |
+| Left ventricle（左心室） | ✅ |  |
+| Mitral valve（僧帽瓣） | ✅ | 左房室瓣後瓣（模型無前瓣） |
+| Aortic valve（主動脈瓣） | ✅ |  |
+| Right coronary artery（右冠狀動脈） | ✅ |  |
+| → Posterior interventricular branch（後室間支） | ✅ |  |
+| → Right marginal branch（右邊緣支） | ✅ |  |
+| Left coronary artery（左冠狀動脈） | ✅ |  |
+| → Anterior interventricular branch（前室間支） | ✅ |  |
+| → Circumflex branch（迴旋支） | ✅ |  |
+| Coronary sinus（冠狀竇） | ✅ |  |
+| Great cardiac vein（大心靜脈） | ✅ |  |
+| Middle cardiac vein（中心靜脈） | ✅ |  |
+| Ascending aorta（升主動脈） | ✅ |  |
+| Aortic arch（主動脈弓） | ✅ |  |
+| → Brachiocephalic trunk（頭臂幹） | ✅ |  |
+| → Right common carotid a.（右總頸動脈） | ✅ |  |
+| → Right subclavian a.（右鎖骨下靜脈〔原文誤植，應為動脈〕） | ✅ | Lab.txt 用字錯誤，依動脈處理 |
+| → Left common carotid a.（左總頸動脈） | ✅ |  |
+| → Left subclavian a.（左鎖骨下動脈） | ✅ |  |
+| Descending aorta（降主動脈）＝Thoracic aorta（胸主動脈）＋Abdominal aorta（腹主動脈） | ✅ ✅ ✅ |  |
+| Common carotid a. → External carotid a.（外頸動脈） | ✅ |  |
+| Common carotid a. → Internal carotid a.（內頸動脈） | ✅ |  |
+| Subclavian a. 分界：Rib 1（第一肋） | ✅ ✅ | 「延續分界」題型 |
+| Axillary a.（腋動脈）分界：Teres major m.（大圓肌） | ✅ | 「延續分界」題型 |
+| Brachial a.（肱動脈） | ✅ |  |
+| → Radial a.（橈動脈） | ✅ |  |
+| → Ulnar a.（尺動脈） | ✅ |  |
+| Celiac trunk（腹腔動脈幹） | ✅ |  |
+| Superior mesenteric a.（上腸繫膜動脈） | ✅ |  |
+| Inferior mesenteric a.（下腸繫膜動脈） | ✅ |  |
+| Renal a.（腎動脈） | ✅ |  |
+| Testicular a.（睪丸動脈）or ovarian a.（卵巢動脈） | ✅ | 只有男性（睪丸動脈）3D |
+| Common iliac a.（髂總動脈） | ✅ |  |
+| → Internal iliac a.（內髂動脈） | ✅ |  |
+| → External iliac a.（外髂動脈）分界：Inguinal lig.（腹股溝韌帶） | ✅ | 「延續分界」題型 |
+| Femoral a.（股動脈）分界：Adductor hiatus（內縮裂孔〔原文，通稱內收肌裂孔〕） | ✅ | 「延續分界」題型 |
+| Popliteal a.（膕動脈） | ✅ |  |
+| → Anterior tibial a.（前脛動脈） | ✅ |  |
+| → Posterior tibial a.（後脛動脈） | ✅ |  |
+| Peroneal (Fibular) a.（腓動脈） | ✅ |  |
+| Superior vena cava（上腔靜脈） | ✅ |  |
+| Inferior vena cava（下腔靜脈） | ✅ |  |
+| Brachiocephalic v.（頭臂靜脈） | ✅ |  |
+| Internal jugular v.（內頸靜脈） | ✅ |  |
+| Subclavian v.（鎖骨下靜脈） | ✅ |  |
+| External jugular v.（外頸靜脈） | ✅ |  |
+| Azygos v.（奇靜脈） | ✅ |  |
+| Cephalic v.（頭靜脈） | ✅ |  |
+| Basilic v.（貴要靜脈） | ✅ |  |
+| Medial cubital v.（正中肘靜脈） | ✅ |  |
+| Greater saphenous v.（大隱靜脈） | ✅ |  |
+| Femoral v.（股靜脈） | ✅ |  |
+| Small saphenous v.（小隱靜脈） | ✅ |  |
+| Popliteal v.（膕靜脈） | ✅ |  |
+
+全部 77 行皆已涵蓋（無缺漏）；其中 5 行含有僅文字的項目（梳狀肌、卵圓窩、心肉柱、卵巢），其餘皆有 3D 模型。

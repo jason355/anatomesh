@@ -1,6 +1,6 @@
 # NOTICE — third-party material and attribution
 
-This project ("Anatomesh" — 3D Anatomy Practical Quiz: `index.html`, `src/bones.html`, `src/muscles.html`, `src/nerves.html`) is licensed under the
+This project ("Anatomesh" — 3D Anatomy Practical Quiz: `index.html`, `src/bones.html`, `src/muscles.html`, `src/nerves.html`, `src/cardio.html`, `src/endocrine.html`) is licensed under the
 **Creative Commons Attribution-ShareAlike 4.0 International** licence (see `LICENSE`).
 Copyright of the original quiz design, code, question text and terminology tables: © [LIN SIA SHENG], [2026].
 
@@ -21,10 +21,11 @@ authors and is credited as they request.
 
 - Licence: https://creativecommons.org/licenses/by-sa/4.0/
 - Used for: muscle meshes and muscle origin/insertion areas (`muscles.html`); nerve centre-lines (curves) and the muscle meshes shown as "supplied muscles" (`nerves.html`); ligament, meniscus and joint-capsule meshes, anatomical label positions, and nerve/vessel centre-lines used to place and carve cranial canals (`bones.html`).
-- Modifications: re-registered onto the BodyParts3D bones, simplified/quantised, smoothed and re-coloured; origin/insertion areas re-classified and side-corrected; centre-lines converted into canal cut-outs; nerve curves re-registered and rebuilt as thin tubes. The inferior gluteal nerve is not present in Z-Anatomy and is drawn as a schematic path by the author.
+- Also used for (`cardio.html`, `endocrine.html`): the heart chambers, valve leaflets with chordae tendineae, papillary muscles, the artery and vein centre-lines (aorta and branches, coronary arteries, cardiac veins, caval, jugular, subclavian, saphenous and other veins), the endocrine glands (pituitary, pineal, thymus, thyroid, parathyroid, suprarenal, pancreas, testis) and the organs, brain-stem pieces and **skeleton** shown for orientation. In these two pages the Z-Anatomy skeleton is used as-is (not BodyParts3D).
+- Modifications: re-registered onto the BodyParts3D bones, simplified/quantised, smoothed and re-coloured; origin/insertion areas re-classified and side-corrected; centre-lines converted into canal cut-outs; nerve curves re-registered and rebuilt as thin tubes. The inferior gluteal nerve is not present in Z-Anatomy and is drawn as a schematic path by the author. For `cardio.html` / `endocrine.html`: vessels were rebuilt as thin tubes from the exported curves (diameters approximate), meshes simplified/quantised, atrial auricles cut out of the atrial meshes by position, and the valve-leaflet meshes split by height into cusps and chordae (approximation); the heart is shown cut open with a clipping plane.
 
 ## Course material
-Structure names follow the course lab list; origin/insertion/action/innervation and nerve root/course/supply/injury texts were written by the author from standard anatomy references. Lecturer slide images are **not** included.
+Structure names follow the course lab list; origin/insertion/action/innervation and nerve root/course/supply/injury texts, and the heart/vessel/endocrine texts (connections, territory, course, function, hormones, histology, clinical points), were written by the author from standard anatomy references. Lecturer slide images are **not** included.
 
 ## Software
 - [three.js](https://threejs.org/) — MIT License, © three.js authors (bundled in each HTML file).
